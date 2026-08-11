@@ -1,0 +1,122 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0B1929;
+    color: #F5F7FA;
+}
+.quiz {
+    width: 90%;
+    max-width: 600px;
+    margin: 50px auto;
+}
+h1 {
+    text-align: center;
+    color: #5DE0D2;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+.subtitle {
+    text-align: center;
+    color: #8FA3B8;
+    margin-bottom: 35px;
+}
+.top {
+    display: flex;
+    justify-content: space-between;
+    color: #9AAFC2;
+    margin-bottom: 10px;
+}
+.top b {
+    color: #5DE0D2;
+}
+.bar {
+    height: 6px;
+    background: #24384D;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+#progress {
+    width: 5%;
+    height: 100%;
+    background: #5DE0D2;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.card {
+    background: #13263A;
+    border: 1px solid #28445D;
+    border-radius: 20px;
+    padding: 40px 25px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.card small {
+    color: #5DE0D2;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+.card h2 {
+    font-size: 23px;
+    line-height: 1.5;
+    margin-top: 20px;
+    color: #F5F7FA;
+}
+.answer {
+    width: 100%;
+    padding: 17px;
+    margin: 6px 0;
+    border: 1px solid #2B4359;
+    border-radius: 13px;
+    background: #102236;
+    color: #E8EEF4;
+    font-size: 16px;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.answer:hover {
+    border-color: #5DE0D2;
+    background: #163047;
+}
+.answer.selected {
+    border: 2px solid #5DE0D2;
+    background: #163047;
+    color: #5DE0D2;
+}
+#next {
+    width: 100%;
+    margin-top: 18px;
+    padding: 16px;
+    border: none;
+    border-radius: 25px;
+    background: #5DE0D2;
+    color: #0B1929;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+#next:hover {
+    background: #7BEAE0;
+}
+.result {
+    text-align: center;
+    background: #13263A;
+    border: 1px solid #28445D;
+    border-radius: 20px;
+    padding: 50px 25px;
+}
+.result h1 {
+    color: #5DE0D2;
+}
+.result p {
+    color: #8FA3B8;
+}
+.final-score {
+    font-size: 55px;
+    color: #5DE0D2;
+    font-weight: bold;
+    margin: 25px 0;
+}
